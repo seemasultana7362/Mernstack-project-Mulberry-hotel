@@ -1,0 +1,6 @@
+{
+  "name": "Mulberry Shades Bengaluru Nandi Hills Resort",
+  "description": "A luxury, premium tribute resort concept nestled in the serene foothills of Nandi Hills, featuring cinematic design, bespoke staying curation, luxury dining, wellness, and staycation packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
